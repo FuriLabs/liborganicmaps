@@ -1,0 +1,9 @@
+prefix=@PREFIX@
+libdir=@LIBDIR@
+includedir=@INCLUDEDIR@
+
+Name: liborganicmaps
+Description: C bindings for Organic Maps
+Version: @VERSION@
+Libs: -L${libdir} -lorganicmaps
+Cflags: -I${includedir}
