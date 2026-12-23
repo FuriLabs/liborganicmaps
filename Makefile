@@ -17,7 +17,7 @@ all: configure
 	cmake --build out $(filter -j%,$(MAKEFLAGS)) --target organicmaps
 
 submodules:
-	cd $(OM) && git submodule update --init --recursive --depth 1
+	git -c safe.directory='*' -C $(OM) submodule update --init --recursive --depth 1
 
 configure: submodules
 	cmake -S $(OM) -B out -G Ninja \
