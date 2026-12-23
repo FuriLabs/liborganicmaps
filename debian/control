@@ -1,0 +1,43 @@
+Source: liborganicmaps
+Section: libs
+Priority: optional
+Maintainer: Bardia Moshiri <bardia@furilabs.com>
+Build-Depends: debhelper-compat (= 13),
+               gcc,
+               g++,
+               make,
+               cmake,
+               ninja-build,
+               pkg-config,
+               git,
+               python3,
+               qt6-base-dev,
+               libglib2.0-dev,
+               libegl-dev,
+               libgles-dev,
+               libgl-dev,
+               libfreetype-dev,
+               libharfbuzz-dev,
+               libicu-dev,
+               libsqlite3-dev,
+               zlib1g-dev,
+Standards-Version: 4.7.0
+Vcs-Browser: https://github.com/furilabs/liborganicmaps
+Vcs-Git: https://github.com/furilabs/liborganicmaps.git
+
+Package: liborganicmaps
+Architecture: any
+Depends: ${misc:Depends},
+         ${shlibs:Depends},
+Description: Organic Maps C bindings
+ Shared library providing a C interface to the Organic Maps engine
+ for offline map rendering, search, routing and navigation.
+
+Package: liborganicmaps-dev
+Section: libdevel
+Architecture: any
+Depends: ${misc:Depends},
+         liborganicmaps (= ${binary:Version}),
+Description: Organic Maps C bindings - development files
+ Header files, shared library linker symlink and pkg-config metadata
+ for developing applications using liborganicmaps.

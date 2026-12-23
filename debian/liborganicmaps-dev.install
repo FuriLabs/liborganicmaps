@@ -1,0 +1,3 @@
+usr/include/organicmaps.h
+usr/lib/*/liborganicmaps.so
+usr/lib/*/pkgconfig/liborganicmaps.pc
